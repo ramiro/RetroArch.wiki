@@ -1,7 +1,7 @@
 # How do RetroArch translations work
 
 * The `msg_hash_str()` macro/function is used all over the RA code base.
-* It accepts one argument, it gets passed a identifier macro. e.g. `msg_hash_to_str(MSG_AUTOSAVE_FAILED)` (taken from [here](https://github.com/libretro/RetroArch/blob/c7c4b723d64b56eeaefa6a29c0d6d7f9854cb3cc/tasks/task_save.c#L310))
+* It accepts one argument, it gets passed a identifier macro. e.g. `msg_hash_to_str(MSG_AUTOSAVE_FAILED)` (taken from [here](../blob/c7c4b723d64b56eeaefa6a29c0d6d7f9854cb3cc/tasks/task_save.c#L310))
 * These identifiers are defined by enums in [`msg_hash.h`](../blob/master/msg_hash.h)
 * These identifiers are associated to the actual English literals in the [`intl/msg_hash_us.h`](../blob/master/intl/msg_hash_us.h) file
 * For this, a `MSG_HASH()` macro is used. It accepts two arguments: The identifier and the English actual string.
