@@ -51,9 +51,6 @@ The final result at runtime in both cases is that the original English literal i
         break;
     ```
   block inside the `msg_hash_to_str()` function
-* Add a `MENU_ENUM_LABEL_VALUE_LANG_XXXXX` item to the `msg_hash_enums` enum
-* Add declaration of a `const char *msg_hash_to_str_xx(enum msg_hash_enums msg)` function
-* Add declaration of a `int menu_hash_get_help_xx_enum(enum msg_hash_enums msg, char *s, size_t len)` function
 * Open `makefile.common`
 * Add `intl/msg_hash_xx.o` to `OBJS`
 * Copy `intl/msg_hash_us.c` to `intl/msg_hash_xx.c`
