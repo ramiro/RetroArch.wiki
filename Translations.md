@@ -51,6 +51,7 @@ The final result at runtime in both cases is that the original English literal i
         break;
     ```
   block inside the `msg_hash_to_str()` function
+* Search for the `#include "msg_hash_us.h"` line and replace it with `#include "msg_hash_xx.h"`
 * Open `makefile.common`
 * Add `intl/msg_hash_xx.o` to `OBJS`
 * Copy `intl/msg_hash_us.c` to `intl/msg_hash_xx.c`
