@@ -60,7 +60,18 @@ The final result at runtime in both cases is that the original English literal i
 * Rename the `menu_hash_get_help_us_enum` function to `menu_hash_get_help_xx_enum`
 * Rename the `menu_hash_to_str_us_label_enum` function to `menu_hash_get_help_xx_enum`
 * Copy `intl/msg_hash_us.h` to `intl/msg_hash_xx.h`
-* Open `intl/msg_hash_xx.h`
+* Open `intl/msg_hash_us.h`
+* Add a
+    ```c
+    MSG_HASH(MENU_ENUM_LABEL_VALUE_LANG_XXXXX, "Xxxxx")
+    ```
+  block
+* Open `menu/menu_setting.c`
+* Add a
+    ```c
+    modes[RETRO_LANGUAGE_XXXXX] = msg_hash_to_str(MENU_ENUM_LABEL_VALUE_LANG_XXXXX);
+    ```
+  assigment to the `setting_get_string_representation_uint_user_language()` function
 * Example: Addition of Arabic language:
   * Commit 45580cb9a8f0fcd0a87f00eadf26d87f05289485
   * Commit d8f1a08a4758851d5530d311303146257cbf8216
