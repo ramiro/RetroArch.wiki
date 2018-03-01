@@ -1,6 +1,6 @@
 ## How do RetroArch translations work
 
-* The `msg_hash_to_str()` function is used all over the RA code base.
+* The `msg_hash_to_str()` function is used all over the RA code base
 * It accepts one argument, it gets passed an identifier e.g. `msg_hash_to_str(MSG_AUTOSAVE_FAILED)` (taken from [here](../blob/c7c4b723d64b56eeaefa6a29c0d6d7f9854cb3cc/tasks/task_save.c#L310))
 * These identifiers are defined by enums in [`msg_hash.h`](../blob/master/msg_hash.h)
 * These identifiers are associated to the actual English literals in the [`intl/msg_hash_us.h`](../blob/master/intl/msg_hash_us.h) and [`intl/msg_hash_lbl.h`](../blob/master/intl/msg_hash_lbl.h) files
@@ -20,7 +20,7 @@
 
 ## Semantics of missing translations
 
-When a `intl/msg_hash_xx.h` file doesn't have a `MSH_HASH(ID, "Translation")` entry for a given `DD`, then it could means one of two things:
+When a `intl/msg_hash_xx.h` file doesn't have a `MSH_HASH(ID, "Translation")` entry for a given `ID`, then it could means one of two things:
 
 * Translators haven't (yet) translated the English literal corresponding to `ID`
 * The actual translation to the target language is exactly equal to the English one. This is rare but it could happen.  A trivial example: The word "Esperanto" is the same and means the same thing in English and Spanish (and Portuguese, ...)
