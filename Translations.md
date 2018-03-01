@@ -73,8 +73,8 @@ The final result at runtime in both cases is that the original English literal i
     ```
   assigment to the `setting_get_string_representation_uint_user_language()` function
 * Example: Addition of Arabic language:
-  * Commit 45580cb9a8f0fcd0a87f00eadf26d87f05289485
-  * Commit d8f1a08a4758851d5530d311303146257cbf8216
+  * Commit [45580cb](https://github.com/libretro/RetroArch/commit/45580cb9a8f0fcd0a87f00eadf26d87f05289485)
+  * Commit [d8f1a08](https://github.com/libretro/RetroArch/commit/d8f1a08a4758851d5530d311303146257cbf8216)
 
 ## See also
 
