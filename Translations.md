@@ -17,9 +17,10 @@
 
 * Translations files (`intl/msg_hash_xx.{c,h}`) in general must be UTF-8 encoded
 * For some languages, the corresponding translation files need to have a "UTF-8 Unicode (with BOM)" encoding, this is, UTF and a [BOM](https://en.wikipedia.org/wiki/Byte_order_mark). AFAIK this is so because a requirement of the MSVC compiler (Windows platform)
+
 ## Semantics of missing translations
 
-When a `intl/msg_hash_xx.h` file doesn't have a `MSH_HASH(ID, "Translation")` entry fora given ÌD`, then it could means one of two things:
+When a `intl/msg_hash_xx.h` file doesn't have a `MSH_HASH(ID, "Translation")` entry for a given `DD`, then it could means one of two things:
 
 * Translators haven't (yet) translated the English literal corresponding to `ID`
 * The actual translation to the target language is exactly equal to the English one. This is rare but it could happen.  A trivial example: The word "Esperanto" is the same and means the same thing in English and Spanish (and Portuguese, ...)
@@ -71,7 +72,7 @@ The final result at runtime in both cases is that the original English literal i
     ```c
     modes[RETRO_LANGUAGE_XXXXX] = msg_hash_to_str(MENU_ENUM_LABEL_VALUE_LANG_XXXXX);
     ```
-  assigment to the `setting_get_string_representation_uint_user_language()` function
+  assignment to the `setting_get_string_representation_uint_user_language()` function
 * Example: Addition of Arabic language:
   * Commit [45580cb](https://github.com/libretro/RetroArch/commit/45580cb9a8f0fcd0a87f00eadf26d87f05289485)
   * Commit [d8f1a08](https://github.com/libretro/RetroArch/commit/d8f1a08a4758851d5530d311303146257cbf8216)
