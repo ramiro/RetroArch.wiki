@@ -7,6 +7,7 @@
 * `intl/msg_hash_xx.c` (new file)
 * `intl/msg_hash_xx.h` (new file)
 * `intl/msg_hash_us.h`
+* `menu/menu_setting.c`
 
 ## Instructions
 
@@ -41,13 +42,13 @@
 17. Rename the `menu_hash_to_str_us()` function to `msg_hash_to_str_xx()` and, inside that same function:
     * Replace the call to `menu_hash_to_str_us_label_enum()` with a call to `menu_hash_to_str_xx_label_enum()`
     * Replace the `#include "msg_hash_us.h"` line with #include "msg_hash_xx.h"
-18. Copy `intl/msg_hash_us.h` to `intl/msg_hash_xx.h`
-19. Open `intl/msg_hash_us.h`
-20. Add a
+18. Open `intl/msg_hash_us.h`
+19. Add a
      ```c
      MSG_HASH(MENU_ENUM_LABEL_VALUE_LANG_XXXXX, "Xxxxx")
      ```
     block
+20. Copy `intl/msg_hash_us.h` to `intl/msg_hash_xx.h`
 21. Open `menu/menu_setting.c`
 22. Add a
      ```c
@@ -56,6 +57,7 @@
     assignment to the `setting_get_string_representation_uint_user_language()` function
 
 ### Example: Addition of Arabic language:
+
 * Commit [45580cb](https://github.com/libretro/RetroArch/commit/45580cb9a8f0fcd0a87f00eadf26d87f05289485)
 * Commit [d8f1a08](https://github.com/libretro/RetroArch/commit/d8f1a08a4758851d5530d311303146257cbf8216)
 
