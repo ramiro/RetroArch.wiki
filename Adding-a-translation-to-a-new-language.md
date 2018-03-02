@@ -56,6 +56,15 @@
      ```
     assignment to the `setting_get_string_representation_uint_user_language()` function
 
+### Translation
+
+If you speak the target language xx then you could start translating literals in
+
+* `intl/msg_hash_xx.c`
+* `intl/msg_hash_xx.h`
+
+by replacing the English original ones with its translations.
+
 ### Example: Addition of Arabic language:
 
 * Commit [45580cb](https://github.com/libretro/RetroArch/commit/45580cb9a8f0fcd0a87f00eadf26d87f05289485)
