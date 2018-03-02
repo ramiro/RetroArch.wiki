@@ -36,17 +36,20 @@
 12. Add `intl/msg_hash_xx.o` to `OBJS`
 13. Copy `intl/msg_hash_us.c` to `intl/msg_hash_xx.c`
 14. Open `intl/msg_hash_xx.c`
-15. Rename the `menu_hash_get_help_us_enum` function to `menu_hash_get_help_xx_enum`
-16. Rename the `menu_hash_to_str_us_label_enum` function to `menu_hash_get_help_xx_enum`
-17. Copy `intl/msg_hash_us.h` to `intl/msg_hash_xx.h`
-18. Open `intl/msg_hash_us.h`
-19. Add a
+15. Rename the `menu_hash_get_help_us_enum()` function to `menu_hash_get_help_xx_enum()`
+16. Rename the `menu_hash_to_str_us_label_enum()` function to `menu_hash_to_str_xx_label_enum()`
+17. Rename the `menu_hash_to_str_us()` function to `msg_hash_to_str_xx()` and, inside that same function:
+    * Replace the call to `menu_hash_to_str_us_label_enum()` with a call to `menu_hash_to_str_xx_label_enum()`
+    * Replace the `#include "msg_hash_us.h"` line with #include "msg_hash_xx.h"
+18. Copy `intl/msg_hash_us.h` to `intl/msg_hash_xx.h`
+19. Open `intl/msg_hash_us.h`
+20. Add a
      ```c
      MSG_HASH(MENU_ENUM_LABEL_VALUE_LANG_XXXXX, "Xxxxx")
      ```
     block
-20. Open `menu/menu_setting.c`
-21. Add a
+21. Open `menu/menu_setting.c`
+22. Add a
      ```c
      modes[RETRO_LANGUAGE_XXXXX] = msg_hash_to_str(MENU_ENUM_LABEL_VALUE_LANG_XXXXX);
      ```
