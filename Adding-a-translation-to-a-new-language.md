@@ -1,3 +1,12 @@
+## Files you need to change
+
+* `libretro-common/include/libretro.h`
+* `msg_hash.h`
+* `msg_hash.c`
+* `Makefile.common`
+* `intl/msg_hash_xx.c` (new file)
+* `intl/msg_hash_xx.h` (new file)
+
 * Open `libretro-common/include/libretro.h`
 * Add a `RETRO_LANGUAGE_XXXXX` item to the `retro_language` enum just above `RETRO_LANGUAGE_LAST`, using the next available integer value
 * Open `msg_hash.h`
@@ -20,7 +29,7 @@
     ```
   block inside the `msg_hash_to_str()` function
 * Search for the `#include "msg_hash_us.h"` line and replace it with `#include "msg_hash_xx.h"`
-* Open `makefile.common`
+* Open `Makefile.common`
 * Add `intl/msg_hash_xx.o` to `OBJS`
 * Copy `intl/msg_hash_us.c` to `intl/msg_hash_xx.c`
 * Open `intl/msg_hash_xx.c`
