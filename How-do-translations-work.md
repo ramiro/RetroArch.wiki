@@ -18,15 +18,14 @@
 
 ## Semantics of missing translations
 
-When a `intl/msg_hash_xx.h` file doesn't have a `MSH_HASH(ID, "Translation")` entry for a given `ID`, then it could means one of two things:
+When a `intl/msg_hash_xx.h` file doesn't have a `MSH_HASH(ID, "Translation")` entry for a given `ID` identifier, then it could means one of two things:
 
 * Translators haven't (yet) translated the English literal corresponding to `ID`
-* The actual translation to the target language is exactly equal to the English one. This is rare but it could happen.  A trivial example: The word "Esperanto" is the same and means the same thing in English and Spanish (and Portuguese, ...)
+* The actual translation to the target language is exactly equal to the English one. This is rare but it could happen.  A trivial example: The word "Esperanto" means the same thing in English and Spanish (and Portuguese, ...)
 
 Currently, there is no way to distinguish between both cases. This is a minor detail but makes impossible for developers and translators to track translation coverage statistics (_"What percentage of the total RA UI literals have been already translated to language X?"_, _"How many literals do I need to translate so the next RA release is fully translated to my language?"_)
 
 The final result at runtime in both cases is that the original English literal is used in the RetroArch UI.
-.libretro.com/tech/new-menu-options/) in the RA developer docs
 
 ## TO DO
 * Investigate and document `msg_has_xx.c` files
