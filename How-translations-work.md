@@ -28,4 +28,4 @@ Currently, there is no way to distinguish between both cases. This is a minor de
 The final result at runtime in both cases is that the original English literal is used in the RetroArch UI.
 
 ## TO DO
-* Investigate and document `msg_has_xx.c` files
+* Investigate and document `msg_hash_xx.c` files
