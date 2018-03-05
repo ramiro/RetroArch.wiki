@@ -25,7 +25,7 @@
   * `msg_hash_ru.{c,h}`
   * `msg_hash_vn.h`
 
-  Be careful when editing these as some text editor do strip the BOM without warning.
+  Be careful when editing these as some text editors do strip the BOM without warning.
 
 ## Semantics of missing translations
 
