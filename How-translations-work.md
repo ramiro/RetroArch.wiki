@@ -14,7 +14,18 @@
 ## Encoding of translation files
 
 * Translations files (`intl/msg_hash_xx.{c,h}`) in general must be UTF-8 encoded
-* For some languages, the corresponding translation files need to have a "UTF-8 Unicode (with BOM)" encoding, this is, UTF and a [BOM](https://en.wikipedia.org/wiki/Byte_order_mark). AFAIK this is so because a requirement of the MSVC compiler (Windows platform)
+* For some languages, the corresponding translation files need to have a "UTF-8 Unicode (with BOM)" encoding, this is, UTF-8 and a [BOM](https://en.wikipedia.org/wiki/Byte_order_mark). AFAIK this is so because a requirement of the MSVC compiler (Windows platform). Currently they are:
+
+  * `msg_hash_ar.{c,h}`
+  * `msg_hash_chs.{c,h}`
+  * `msg_hash_cht.{c,h}`
+  * `msg_hash_ja.{c,h}`
+  * `msg_hash_ko.{c,h}`
+  * `msg_hash_pl.{c,h}`
+  * `msg_hash_ru.{c,h}`
+  * `msg_hash_vn.h`
+
+  Be careful when editing these as some text editor do strip the BOM without warning.
 
 ## Semantics of missing translations
 
